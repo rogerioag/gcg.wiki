@@ -51,7 +51,6 @@ begin
 end logic;
 ```
 
-
 No diretorio testbench foi criado o arquivo and2\_tb.vhd que é o testbench para a entidade and2, conforme podemos ver no Código~\ref{cod:and2_tb}, novamente alteramos type para std\_logic e criamos os casos de teste.
 
 ```vhdl
@@ -121,24 +120,22 @@ architecture logic of and2_tb is
 end logic;
 ```
 
-==Compiling, Running and Viewing results==
+## Compiling, Running and Viewing results
 
 Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade and2 será analisada e compilada e o teste será executado e no final será apresentado a tela do gtkwave com o diagrama de tempo (forma de onda).
 
-#labels Comando para executar o testbench da entidade and2.
+## Comando para executar o testbench da entidade and2.
 
-<code language="make">
+```bash
 make compile TESTBENCH=and2_tb
 make run TESTBENCH=and2_tb
 make view TESTBENCH=and2_tb
-</code>
+```
 
-
-
-<code language="make">
+```bash
 make all TESTBENCH=and2_tb
-</code>
+```
 
 O diagrama do resultado pode ser visualizado na Figura:
 
-http://wiki.gcg.googlecode.com/hg/images/gtw_and2.png
+![](images/gtw_and2.png){ width=50% }
