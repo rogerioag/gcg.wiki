@@ -143,9 +143,4 @@ make all TESTBENCH=and2_tb
 
 O diagrama do resultado pode ser visualizado na [Figura](#fig:thing).
 
-<div id="#fig:thing" class="figure">
-![Figure 1: some caption](images/gtw_and2.png)
-
-</div>
-
-
+![Figure 1: some caption](images/gtw_and2.png){fig:thing}
