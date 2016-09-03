@@ -49,9 +49,14 @@ begin
 end logic;
 ```
 
-No diretorio testbench foi criado o arquivo and2\_tb.vhd que é o testbench para a entidade and2, conforme podemos ver no [Código](cod:and2_tb), novamente alteramos type para std\_logic e criamos os casos de teste.
+No diretorio testbench foi criado o arquivo and2\_tb.vhd que é o testbench para a entidade and2, conforme podemos ver no [Código](#cod:and2_tb), novamente alteramos type para std\_logic e criamos os casos de teste.
 
-[see @cod:and2_tb]
+Look at [Figure 1](#cod:and2_tb).
+
+<div id="#fig:thing" class="figure">
+![Figure 1: some caption](image.png)
+
+</div>
 
 <pre id="cod:and2_tb" class="vhdl numberLines">
   <code>
