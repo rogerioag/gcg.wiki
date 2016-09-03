@@ -138,4 +138,4 @@ make all TESTBENCH=or2_tb
 
 O diagrama do resultado pode ser visualizado na Figura:
 
-![](gcg/tutorial/figuras/gtw_or2.png)
+![](https://github.com/rogerioag/gcg/blob/master/tutorial/figuras/gtw_or2.png)
