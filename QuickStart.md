@@ -1,4 +1,4 @@
-# Individuals Commands =
+# Individuals Commands
 
 ## Make project directories and initial files
 
