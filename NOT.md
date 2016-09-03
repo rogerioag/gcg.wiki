@@ -1,5 +1,5 @@
 
-# OR Gate
+# NOT Gate
 
 ## Description
 
