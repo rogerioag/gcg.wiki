@@ -50,7 +50,7 @@ end logic;
 ```
 
 No diretorio testbench foi criado o arquivo and2\_tb.vhd que é o testbench para a entidade and2, conforme podemos ver no [Código](#cod_and2_tb), novamente alteramos type para _std\_logic_ e criamos os casos de teste.
-<pre id="cod_and2_tb"\>
+<a name="cod_and2_tb"/a>
 ```vhdl
 -- Testebench gerado via script.
 -- Data: Sex,30/12/2011-14:41:09
