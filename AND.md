@@ -138,4 +138,4 @@ make all TESTBENCH=and2_tb
 
 O diagrama do resultado pode ser visualizado na Figura:
 
-![](images/gtw_and2.png){ width=50% }
+![](images/gtw_and2.png)
