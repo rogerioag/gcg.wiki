@@ -136,5 +136,6 @@ make all TESTBENCH=and2_tb
 ```
 
 O diagrama do resultado pode ser visualizado na [Figura](#fig_gtw_and2).
+
 <a name="fig_gtw_and2"/a>
 ![](images/gtw_and2.png)
