@@ -1,7 +1,5 @@
-Welcome to the gcg wiki!
-
 # Introduction
 
-[QuickStart]
+[QuickStart](QuickStart.md)
 
-[Tutorial]
+[Tutorial](Tutorial.md)
