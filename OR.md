@@ -1,11 +1,6 @@
 
 
 # OR Gate
-
-<wiki:toc max_depth="2" />
-
-[TOC]
-
 ## Description
 
 The OR gate implements the function described in truth table, considering inputs (x, y) and output (z):
