@@ -10,7 +10,7 @@
 
 -   [AND](AND)
 -   [OR](OR)
--   [NOT NOT)
+-   [NOT](NOT)
 
 ## Other Gates
 
