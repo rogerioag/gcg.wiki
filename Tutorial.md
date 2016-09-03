@@ -8,16 +8,16 @@
 ## Basic Gates
 
 
--   [AND](AND.md)
--   [OR](OR.md)
--   [NOT NOT.md)
+-   [AND](AND)
+-   [OR](OR)
+-   [NOT NOT)
 
 ## Other Gates
 
--   [NAND](NAND.md)
--   [NOR](NOR.md)
--   [XOR](XOR.md)
--   [XNOR](XNOR.md)
+-   [NAND](NAND)
+-   [NOR](NOR)
+-   [XOR](XOR)
+-   [XNOR](XNOR)
 
 ## ULA 1-bit
 
