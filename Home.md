@@ -1,5 +1,5 @@
 # Introduction
 
-[QuickStart](QuickStart.md)
+[QuickStart](QuickStart)
 
-[Tutorial](Tutorial.md)
+[Tutorial](Tutorial)
