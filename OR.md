@@ -23,8 +23,9 @@ make new PROJECT=or2 ARCH=logic IN=x,y OUT=z
 ```
 
 Verificando a estrutura do projeto, pode-se ver que foram criados o arquivo da entidade no diretório src e do teste no diretório testbench. 
-O Código VHDL gerado para a entidade or2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x or y) que gera o resultado descrito na tabela verdade.
+O [Código](#cod_or2) VHDL gerado para a entidade or2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x or y) que gera o resultado descrito na tabela verdade.
 
+<a name="cod_or2"/a>
 ```vhdl
 -- Projeto gerado via script.
 -- Data: Sex,30/12/2011-14:41:09
@@ -46,8 +47,9 @@ begin
 end logica;
 ```
 
-No diretorio testbench foi criado o arquivo or2\_tb.vhd que é o testbench para a entidade or2, conforme podemos ver no Código~\ref{cod:or2_tb}, novamente alteramos type para std\_logic e criamos os casos de teste.
+No diretorio testbench foi criado o arquivo _or2\_tb.vhd_ que é o testbench para a entidade or2, conforme podemos ver no [Código](#cod_or2_tb), novamente alteramos type para _std\_logic_ e criamos os casos de teste.
 
+<a name="cod_or2_tb"/a>
 ```vhdl
 -- Testebench gerado via script.
 -- Data: Sex,30/12/2011-14:41:09
@@ -131,6 +133,7 @@ make view TESTBENCH=or2_tb
 make all TESTBENCH=or2_tb
 ```
 
-O diagrama do resultado pode ser visualizado na Figura:
+O diagrama do resultado pode ser visualizado na [Figura](#fig_gtw_or2).
 
+<a name="fig_gtw_or2"/a>
 ![](https://github.com/rogerioag/gcg/blob/master/tutorial/figuras/gtw_or2.png)

@@ -120,7 +120,7 @@ end logic;
 
 ## Compiling, Running and Viewing results
 
-Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade nand2 será analisada e compilada e o teste será executado e no final será apresentado a tela do gtkwave com o diagrama de tempo (forma de onda).
+Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade _nand2_ será analisada e compilada e o teste será executado e no final será apresentado a tela dog gtkwave com o diagrama de tempo (forma de onda).
 
 ## Comando para executar o testbench da entidade nand2.
 
