@@ -1,0 +1,20 @@
+#summary Tutorial e Exemplos.
+#labels tutorial,ghdl,gcg
+
+= Tutoriais e Exemplos =
+
+= Portas Básicas =
+
+* [AND AND] <br>
+* [OR OR] <br>
+* [NOT NOT] <br>
+
+=Outras portas=
+
+* [NAND] <br>
+* [NOR] <br>
+* [XOR] <br>
+* [XNOR] <br>
+
+=ULA 1-bit=
+[http://gcg.googlecode.com/hg/tutorial/tutorial.pdf Tutorial ULA 1-bit PDF]
