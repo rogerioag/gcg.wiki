@@ -23,7 +23,7 @@ make new PROJECT=xor2 ARCH=logic IN=x,y OUT=z
 ```
 
 Verificando a estrutura do projeto, pode-se ver que foram criados o arquivo da entidade no diretório src e do teste no diretório testbench. 
-O Código VHDL gerado para a entidade xor2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x and y) que gera o resultado descrito na tabela verdade.
+O Código VHDL gerado para a entidade xor2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x xor y) que gera o resultado descrito na tabela verdade.
 
 ```vhdl
 -- Projeto gerado via script.
