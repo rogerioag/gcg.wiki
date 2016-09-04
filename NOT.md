@@ -21,8 +21,9 @@ make new PROJECT=inversor ARCH=logic IN=x OUT=y
 ```
 
 Verificando a estrutura do projeto, pode-se ver que foram criados o arquivo da entidade no diretório src e do teste no diretório testbench. 
-O Código VHDL gerado para a entidade inversor foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica ( y <= not a;) que gera o resultado descrito na tabela verdade.
+O [Código](#cod_inversor) VHDL gerado para a entidade inversor foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica ( y <= not a;) que gera o resultado descrito na tabela verdade.
 
+<a name="cod_inversor"/a>
 ```vhdl
 -- Projeto gerado via script.
 -- Data: Sex,30/12/2011-23:36:18
@@ -47,8 +48,9 @@ end logica;
 
 ```
 
-No diretorio testbench foi criado o arquivo inversor\_tb.vhd que é o testbench para a entidade inversor, conforme podemos ver no Código~\ref{cod:inversor_tb}, novamente alteramos type para std\_logic e criamos os casos de teste.
+No diretorio testbench foi criado o arquivo _inversor\_tb.vhd_ que é o testbench para a entidade inversor, conforme podemos ver no [Código](#cod_inversor_tb), novamente alteramos type para _std\_logic_ e criamos os casos de teste.
 
+<a name="cod_inversor_tb"/a>
 ```vhdl
 -- Testebench gerado via script.
 -- Data: Sex,30/12/2011-23:36:18
@@ -119,7 +121,7 @@ end logica;
 
 ## Compiling, Running and Viewing results
 
-Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade inversor será analisada e compilada e o teste será executado e no final será apresentado a tela do gtkwave com o diagrama de tempo (forma de onda).
+Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade inversor será analisada e compilada e o teste será executado e no final será apresentado a tela do [gtkwave](http://gtkwave.sourceforge.net) com o diagrama de tempo (forma de onda).
 
 ## Comando para executar o testbench da entidade inversor.
 
@@ -133,6 +135,8 @@ make view TESTBENCH=inversor_tb
 make all TESTBENCH=inversor_tb
 ```
 
-O diagrama do resultado pode ser visualizado na Figura:
+O diagrama do resultado pode ser visualizado na [Figura](#fig_gtw_inversor).
+
+<a name="fig_gtw_inversor"/a>
 
 ![](https://github.com/rogerioag/gcg/blob/master/tutorial/figuras/gtw_inversor.png)

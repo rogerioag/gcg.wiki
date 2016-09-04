@@ -23,8 +23,9 @@ make new PROJECT=nor2 ARCH=logic IN=x,y OUT=z
 ```
 
 Verificando a estrutura do projeto, pode-se ver que foram criados o arquivo da entidade no diretório src e do teste no diretório testbench. 
-O Código VHDL gerado para a entidade nor2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x nor y) que gera o resultado descrito na tabela verdade.
+O [Código](#cod_nor2) VHDL gerado para a entidade nor2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x nor y) que gera o resultado descrito na tabela verdade.
 
+<a name="cod_nor2"/a>
 ```vhdl
 -- Projeto gerado via script.
 -- Data: Sáb,31/12/2011-01:19:07
@@ -48,8 +49,9 @@ begin
 end logica;
 ```
 
-No diretorio testbench foi criado o arquivo nor2\_tb.vhd que é o testbench para a entidade nor2, conforme podemos ver no Código~\ref{cod:nor2_tb}, novamente alteramos type para std\_logic e criamos os casos de teste.
+No diretorio testbench foi criado o arquivo _nor2\_tb.vhd_ que é o testbench para a entidade nor2, conforme podemos ver no [Código](#cod_nor2_tb), novamente alteramos type para _std\_logic_ e criamos os casos de teste.
 
+<a name="cod_nor2_tb"/a>
 ```vhdl
 -- Testebench gerado via script.
 -- Data: Sáb,31/12/2011-01:19:07
@@ -119,7 +121,7 @@ end logica;
 
 ## Compiling, Running and Viewing results
 
-Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade nor2 será analisada e compilada e o teste será executado e no final será apresentado a tela do gtkwave com o diagrama de tempo (forma de onda).
+Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade nor2 será analisada e compilada e o teste será executado e no final será apresentado a tela do [gtkwave](http://gtkwave.sourceforge.net) com o diagrama de tempo (forma de onda).
 
 ## Comando para executar o testbench da entidade nor2.
 
@@ -133,7 +135,8 @@ make view TESTBENCH=nor2_tb
 make all TESTBENCH=nor2_tb
 ```
 
-O diagrama do resultado pode ser visualizado na Figura:
+O diagrama do resultado pode ser visualizado na [Figura](#fig_gtw_nor2).
 
+<a name="fig_gtw_nor2"/a>
 ![](https://github.com/rogerioag/gcg/blob/master/tutorial/figuras/gtw_nor2.png)
 

@@ -25,8 +25,9 @@ make new PROJECT=nand2 ARCH=logic IN=x,y OUT=z
 ```
 
 Verificando a estrutura do projeto, pode-se ver que foram criados o arquivo da entidade no diretório src e do teste no diretório testbench. 
-O Código VHDL gerado para a entidade _nand2_ foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x nand y) que gera o resultado descrito na tabela verdade.
+O [Código](#cod_nand2) VHDL gerado para a entidade _nand2_ foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x nand y) que gera o resultado descrito na tabela verdade.
 
+<a name="cod_nand2"/a>
 ```vhdl
 -- Projeto gerado via script.
 -- Data: Sex,30/12/2011-14:41:09
@@ -49,8 +50,9 @@ begin
 end logic;
 ```
 
-No diretorio testbench foi criado o arquivo nand2\_tb.vhd que é o testbench para a entidade nand2, conforme podemos ver no Código~\ref{cod:nand2_tb}, novamente alteramos type para std\_logic e criamos os casos de teste.
+No diretorio testbench foi criado o arquivo nand2\_tb.vhd que é o testbench para a entidade nand2, conforme podemos ver no [Código](#cod_nand2_tb), novamente alteramos type para std\_logic e criamos os casos de teste.
 
+<a name="cod_nand2_tb"/a>
 ```vhdl
 -- Testebench gerado via script.
 -- Data: Sex,30/12/2011-14:41:09
@@ -120,7 +122,7 @@ end logic;
 
 ## Compiling, Running and Viewing results
 
-Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade _nand2_ será analisada e compilada e o teste será executado e no final será apresentado a tela dog gtkwave com o diagrama de tempo (forma de onda).
+Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade _nand2_ será analisada e compilada e o teste será executado e no final será apresentado a tela dog [gtkwave](http://gtkwave.sourceforge.net) com o diagrama de tempo (forma de onda).
 
 ## Comando para executar o testbench da entidade nand2.
 
@@ -134,6 +136,7 @@ make view TESTBENCH=nand2_tb
 make all TESTBENCH=nand2_tb
 ```
 
-O diagrama do resultado pode ser visualizado na Figura:
+O diagrama do resultado pode ser visualizado na [Figura](#fig_gtw_nand2)
 
+<a name="fig_gtw_nand2"/a>
 ![](images/gtw_nand2.png)

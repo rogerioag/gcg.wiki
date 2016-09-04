@@ -23,8 +23,9 @@ make new PROJECT=xnor2 ARCH=logic IN=x,y OUT=z
 ```
 
 Verificando a estrutura do projeto, pode-se ver que foram criados o arquivo da entidade no diretório src e do teste no diretório testbench. 
-O Código VHDL gerado para a entidade xnor2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x xnor y) que gera o resultado descrito na tabela verdade.
+O [Código](#cod_xnor2) VHDL gerado para a entidade xnor2 foi criado, sendo necessário somente colocarmos o tipo das variáveis e a expressão lógica (z <= x xnor y) que gera o resultado descrito na tabela verdade.
 
+<a name="cod_xnor2"/a>
 ```vhdl
 -- Projeto gerado via script.
 -- Data: Sáb,31/12/2011-01:19:09
@@ -48,8 +49,9 @@ begin
 end logica;
 ```
 
-No diretorio testbench foi criado o arquivo xnor2\_tb.vhd que é o testbench para a entidade xnor2, conforme podemos ver no Código~\ref{cod:xnor2_tb}, novamente alteramos type para std\_logic e criamos os casos de teste.
+No diretorio testbench foi criado o arquivo xnor2\_tb.vhd que é o testbench para a entidade xnor2, conforme podemos ver no [Código](cod_xnor2_tb), novamente alteramos type para std\_logic e criamos os casos de teste.
 
+<a name="cod_xnor2_tb"/a>
 ```vhdl
 -- Testebench gerado via script.
 -- Data: Sáb,31/12/2011-01:19:09
@@ -119,7 +121,7 @@ end logica;
 
 ## Compiling, Running and Viewing results
 
-Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade xnor2 será analisada e compilada e o teste será executado e no final será apresentado a tela do gtkwave com o diagrama de tempo (forma de onda).
+Executando os comandos make apresentado no Código, se tudo estiver correto, a entidade xnor2 será analisada e compilada e o teste será executado e no final será apresentado a tela do [gtkwave](http://gtkwave.sourceforge.net) com o diagrama de tempo (forma de onda).
 
 ## Comando para executar o testbench da entidade and2.
 
@@ -133,6 +135,7 @@ make view TESTBENCH=xnor2_tb
 make all TESTBENCH=xnor2_tb
 ```
 
-O diagrama do resultado pode ser visualizado na Figura:
+O diagrama do resultado pode ser visualizado na [Figura](#fig_gtw_xnor2).
 
+<a name="fig_gtw_xnor2"/a>
 ![](https://github.com/rogerioag/gcg/blob/master/tutorial/figuras/gtw_xnor2.png)
