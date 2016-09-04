@@ -3,7 +3,7 @@
 
 ## Description
 
-The AND gate implements the function described in truth table, considering inputs (x, y) and output (z):
+The XNOR gate implements the function described in truth table, considering inputs (x, y) and output (z):
 
 |  x  |  y  |  z  |
 |-----|-----|-----|
@@ -13,11 +13,11 @@ The AND gate implements the function described in truth table, considering input
 |  1  |  1  |  1  |
 
 
-## Building AND Gate component in gcg
+## Building XNOR Gate component in gcg
 
 Para criar componentes básicos, como neste exemplo uma porta XNOR, pode ser utilizado o comando _make new_. Note que denominamos o projeto de _xnor2_ pelo fato do componente ter duas entradas, valor esse passado para o _make_ na variável PROJECT e a arquitetura para esse elemento básico foi definida como lógica, por meio da variável ARCH.
 
-### Make command to build AND gate
+### Make command to build XNOR gate
 ```bash
 make new PROJECT=xnor2 ARCH=logic IN=x,y OUT=z
 ```
